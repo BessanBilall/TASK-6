@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Store</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="navbar">
+    <h2>My Store</h2>
+    <a href="admin.html" class="btn">Admin Panel</a>
+  </div>
+
+  <div class="container">
+
+    <div class="filter-box">
+      <input type="text" id="searchInput" placeholder="Search products...">
+
+      <select id="categorySelect">
+        <option value="all">All</option>
+        <option value="Clothes">Clothes</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Accessories">Accessories</option>
+      </select>
+
+      <select id="sortSelect">
+        <option value="default">Default</option>
+        <option value="lowHigh">Price: Low to High</option>
+        <option value="highLow">Price: High to Low</option>
+      </select>
+    </div>
+
+    <div class="slider-box">
+      <button class="slide-btn" id="prevBtn">&#10094;</button>
+      <div class="slider" id="productSlider">
+      </div>
+      <button class="slide-btn" id="nextBtn">&#10095;</button>
+    </div>
+
+  </div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
